@@ -1,0 +1,149 @@
+downloads/
+models/
+*.onnx
+*.pth
+.env
+
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+frontend/env.local
+
+env.local
+*.local
+
+
+note.txt
+task.md
+walkthrough.md
+CLAUDE.md
+AGENTS.md
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE / Editor
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Python Build
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# =========================
+# Testing / Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
+.next/
+out/
+coverage/
+
+# =========================
+# Media / Downloads
+# =========================
+downloads/
+uploads/
+temp/
+tmp/
+cache/
+
+# =========================
+# AI / Models
+# =========================
+models/
+checkpoints/
+weights/
+*.ckpt
+*.pth
+*.onnx
+*.pt
+
+# =========================
+# Database
+# =========================
+*.db
+*.sqlite3
+
+# =========================
+# Runtime
+# =========================
+*.pid
+
+# =========================
+# Binary / Compiled
+# =========================
+bin/
+obj/
+
+# =========================
+# Package Managers
+# =========================
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# =========================
+# Misc
+# =========================
+scratch/
